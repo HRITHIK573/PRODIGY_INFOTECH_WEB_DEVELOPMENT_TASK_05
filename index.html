@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>🌤 Weather App</h1>
+        <p class="subtitle">Check the weather anywhere in the world</p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="cityInput"
+                placeholder="Enter city name..."
+            >
+            <button id="searchBtn">Search</button>
+        </div>
+
+        <button id="locationBtn" class="location-btn">
+            📍 Use My Location
+        </button>
+
+        <p id="message"></p>
+
+        <div id="weatherInfo" class="weather-card hidden">
+
+            <h2 id="cityName">City Name</h2>
+
+            <div id="weatherIcon" class="weather-icon">☀️</div>
+
+            <h1 id="temperature">--°C</h1>
+
+            <h3 id="description">Weather Condition</h3>
+
+            <div class="details">
+
+                <div class="detail-box">
+                    <span>💧</span>
+                    <p>Humidity</p>
+                    <h3 id="humidity">--%</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>💨</span>
+                    <p>Wind Speed</p>
+                    <h3 id="wind">-- km/h</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>🌡️</span>
+                    <p>Feels Like</p>
+                    <h3 id="feelsLike">--°C</h3>
+                </div>
+
+                <div class="detail-box">
+                    <span>☁️</span>
+                    <p>Cloud Cover</p>
+                    <h3 id="clouds">--%</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
